@@ -85,19 +85,28 @@ print(num_squares(grid6), 6)
 print(num_squares(main_grid))
 
 '''
+side: 4
+
 rotation: 1
-step: 4
 . # . . .
 . . . . #
 . . . . .
 # . . . . 
 . . . # .
 
+rotation: 2
 . . # . .
 . . . . . 
 # . . . #
 . . . . . 
 . . # . .
+
+rotation: 3
+. . . # .
+# . . . . 
+. . . . .
+. . . . # 
+. # . . .
 
 . . . . #
 . . . . . 
